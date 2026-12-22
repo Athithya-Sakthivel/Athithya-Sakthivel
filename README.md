@@ -32,7 +32,7 @@ A selection of projects built around AI applications, cloud infrastructure, and 
 
 ---
 
-> All metrics are measured in self-managed development and staging environments, not production. Results are environment-specific. Each repository documents its evaluation methodology, measurement context, setup instructions, design trade-offs, and limitations.
+All metrics are measured in self-managed development and staging environments, not production. Results are environment-specific. Each repository documents its evaluation methodology, measurement context, setup instructions, design trade-offs, and limitations.
 
 ---
 
